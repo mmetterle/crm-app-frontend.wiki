@@ -15,7 +15,8 @@ These are some of the goals to complete when deploying this product. This will h
 ![Mockup-Dashboard](https://github.com/mmetterle/crm-app-frontend/blob/crm-data-grid-feature/images/Mockup%20-%20Dashboard.png)
 
 ### Top 50 Contributors Mockup
-   * When navigating to this feature from the dashboard, this will initially list the top 50 contributors or less for making donations that currently pertain to that CRM user's account. After clicking the drop down "View All Names", it will produce a global list of all contributors regardless of the CRM user's account.
+   * When navigating to this feature from the dashboard, this will initially list the top 50 contributors or less for making donations that currently pertain to that CRM user's account. After clicking the drop down "View All Names", it will produce a global list of all contributors regardless of the CRM user's account. If you would like to see an example of the code base I am currently working on for creating data-grids in react for this feature, please see the following:
+https://github.com/mmetterle/crm-app-frontend/tree/crm-data-grid-feature/crm-data-grid-master
 ![Mock-Top50](https://github.com/mmetterle/crm-app-frontend/blob/crm-data-grid-feature/images/Mockup%20-%20Top%2050%20Contributors.png)
 
 ### Leads
