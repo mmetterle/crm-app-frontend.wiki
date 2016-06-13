@@ -17,3 +17,7 @@
 * After navigating to the leads feature from the dashboard, this will list the total amount of leads (number of individuals that are interested in making donations), the number of occurrences that have taken place to obtain those leads, and the total amount that has been donated. This can also be broken down in more detail when clicking on the donation amount. It will list the names of the individuals, how you met them and their individual donation amount.
 ![Mockup-Leads](https://github.com/mmetterle/crm-app-frontend/blob/crm-data-grid-feature/images/Mockup%20-%20Leads.png)
 
+### Todo List
+* This is a simple todo list that will track the tasks to complete for each user in order to obtain donations from different leads. When tasks are not completed by the end of the week, whatever remains will be automatically carried over to the next week.
+![Mockup-TodoList](https://github.com/mmetterle/crm-app-frontend/blob/crm-data-grid-feature/images/Mockup%20-%20TodoList.png)
+
