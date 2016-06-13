@@ -4,7 +4,7 @@ A CRM (Customer Relationship Management) consolidates customer information and d
 These are some of the goals to complete when deploying this product. This will hopefully help manage and automate those processes specifically for the non-profit sector. This will help individuals obtain donations from individuals in different organizations.
 
 ### Login Page Mockup
-   * Once the user logs in with an email address and password and it link that information with their registered account. If you would like to see an example of the code base for working on the login page, please see the following:
+   * Once the user logs in with an email address and password, it will link that information with their registered account. If you would like to see an example of the code base for working on the login page, please see the following:
 https://github.com/mmetterle/crm-app-frontend/tree/crm-data-grid-feature/crm-login-form-master
 ![Login Mockup](https://github.com/mmetterle/crm-app-frontend/blob/crm-data-grid-feature/images/Mockup%20-%20Login.png)
 
