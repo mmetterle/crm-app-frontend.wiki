@@ -3,10 +3,17 @@
    * Once the user logs in with an email address and password and it link that information with their registered account.
 
 ![Login Mockup](https://github.com/mmetterle/crm-app-frontend/blob/crm-data-grid-feature/images/Mockup%20-%20Login.png)
+
 ### Dashboard Mockup
    * Once the users logs into the CRM, they will be taken to the following dashboard. The dashboard will allow them to navigate to all the appropriate areas to track customer data.
 
 ![Mockup-Dashboard](https://github.com/mmetterle/crm-app-frontend/blob/crm-data-grid-feature/images/Mockup%20-%20Dashboard.png)
+
 ### Top 50 Contributors Mockup
    * When navigating to this feature from the dashboard, this will initially list the top 50 contributors or less for making donations that currently pertain to that CRM user's account. After clicking the drop down "View All Names", it will produce a global list of all contributors regardless of the CRM user's account.
 ![Mock-Top50](https://github.com/mmetterle/crm-app-frontend/blob/crm-data-grid-feature/images/Mockup%20-%20Top%2050%20Contributors.png)
+
+### Leads
+* After navigating to the leads feature from the dashboard, this will list the total amount of leads (number of individuals that are interested in making donations), the number of occurrences that have taken place to obtain those leads, and the total amount that has been donated. This can also be broken down in more detail when clicking on the donation amount. It will list the names of the individuals, how you met them and their individual donation amount.
+![Mockup-Leads](https://github.com/mmetterle/crm-app-frontend/blob/crm-data-grid-feature/images/Mockup%20-%20Leads.png)
+
