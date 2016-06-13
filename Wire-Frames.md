@@ -1,4 +1,8 @@
 # Initial mock up CRM App
+A CRM (Customer Relationship Management) consolidates customer information and documents into a single database so business users can more easily access and manage it. Other main functions include recording various customer interactions (over email, phone calls, social media or other channels, depending on system capabilities), automating various workflow processes such as tasks, calendars and alerts, and giving managers the ability to track performance and productivity based on information logged within the system. 
+
+These are some of the goals to complete when deploying this product. This will hopefully help manage and automate those processes specifically for the non-profit sector. This will help individuals obtain donations from individuals in different organizations.
+
 ### Login Page Mockup
    * Once the user logs in with an email address and password and it link that information with their registered account.
 
